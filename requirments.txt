@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pandas
+requests
+selenium
+python-dotenv
+supabase
+apscheduler
+nest_asyncio
+aiohttp
